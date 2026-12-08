@@ -1,0 +1,142 @@
+[
+  {
+    "id": "the-flow-set",
+    "title": "The Flow Set",
+    "price": 490,
+    "currency": "MAD",
+    "sizes": [
+      "S-M",
+      "L-XL"
+    ],
+    "available": true,
+    "variants": [
+      {
+        "label": "S-M",
+        "available": true
+      },
+      {
+        "label": "L-XL",
+        "available": true
+      }
+    ],
+    "images": [
+      "assets/the-flow-set-1.jpg",
+      "assets/the-flow-set-2.jpg",
+      "assets/the-flow-set-3.jpg"
+    ],
+    "source": "https://kellamw.com/products/the-flow-set",
+    "description": "THE FLOW SET Pensé et conçu pour la modest fashion. The Flow Set revisite les codes de la modest fashion à travers un jeu de volumes, de superpositions et de détails singuliers. L’ensemble se compose d’une chemise oversize à col châle et d’une jupe accessoire assortie, conçue pour se porter par-dessus un pantalon. Ses manches amples, sublimées par des liens à nouer aux poignets, apportent une touche distinctive à la silhouette. Pensée pour les amateurs de layering, la jupe accessoire permet de jouer avec les longueurs et les superpositions pour créer une silhouette originale, tout en conservant une allure couvrante et contemporaine. Détails du produit Chemise oversize à col châle * Manches amples avec liens à nouer aux poignets * Fermeture boutonnée sur le devant * Jupe accessoire assortie * Motif à carreaux prune et gris * Conçu spécialement pour la modest fashion Composition: * Popeline 100% coton"
+  },
+  {
+    "id": "the-perfect-white-shirt",
+    "title": "The Perfect white shirt",
+    "price": 450,
+    "currency": "MAD",
+    "sizes": [
+      "S-M",
+      "L-XL"
+    ],
+    "available": true,
+    "variants": [
+      {
+        "label": "S-M",
+        "available": true
+      },
+      {
+        "label": "L-XL",
+        "available": true
+      }
+    ],
+    "images": [
+      "assets/the-perfect-white-shirt-1.jpg",
+      "assets/the-perfect-white-shirt-2.jpg",
+      "assets/the-perfect-white-shirt-3.jpg"
+    ],
+    "source": "https://kellamw.com/products/the-perfect-white-shirt",
+    "description": "THE PERFECT WHITE SHIRT Un essentiel revisité pour la modest fashion. The Perfect White Shirt réinterprète un grand classique du vestiaire à travers une silhouette oversize, des volumes généreux et un détail signature : son grand nœud au col. Conçue spécialement pour la modest fashion, elle associe couvrance, confort et caractère. Ses manches larges, sa coupe ample et sa longueur couvrante lui confèrent une allure contemporaine, tandis que son col à nouer apporte une touche féminine et singulière. Portée avec un pantalon ample pour une silhouette minimaliste ou associée à des pièces plus affirmées, elle s’adapte à différentes envies et façons de s’habiller. Détails du produit *Chemise blanche Large * Col avec lien à nouer en grand nœud * Manches larges et poignets boutonnés * Coupe ample et longueur couvrante * Conçue pour la modest fashion Composition : * Popeline 100% coton"
+  },
+  {
+    "id": "settled-set-mocha-sand",
+    "title": "Settled Set - Mocha Sand",
+    "price": 550,
+    "currency": "MAD",
+    "sizes": [
+      "S-M",
+      "L-XL"
+    ],
+    "available": true,
+    "variants": [
+      {
+        "label": "S-M",
+        "available": true
+      },
+      {
+        "label": "L-XL",
+        "available": true
+      }
+    ],
+    "images": [
+      "assets/settled-set-mocha-sand-1.jpg",
+      "assets/settled-set-mocha-sand-2.jpg",
+      "assets/settled-set-mocha-sand-3.jpg"
+    ],
+    "source": "https://kellamw.com/products/settled-set-mocha-sand",
+    "description": "Ensemble léger. Ensemble deux pièces, composé d'une chemise et un pantalon wide leg. De l’idée au produit, entièrement signé Kella. Chemise : Coupe droite et ample Fermeture croisée à boutons Manches longues raglan Col chemisier Dos avec plis creux Pièce versatile : à porter fermée comme chemise, ou ouverte en veste légère. Pantalon : Pantalon large à tombé fluide Taille structurée avec élastique pour plus de confort Couture nervure devant Poches latérales pratiques Deux poches plaquées à l'arrière Composition : Popeline effet lin. 100% Coton organique. Entretien : Lavage en machine à max 20 ºC, cycle délicat Repassage à température douce (max. 110 ºC) Ne pas sécher en machine."
+  },
+  {
+    "id": "settled-set-olive-breeze",
+    "title": "Settled Set - Olive breeze",
+    "price": 550,
+    "currency": "MAD",
+    "sizes": [
+      "S-M",
+      "L-XL"
+    ],
+    "available": true,
+    "variants": [
+      {
+        "label": "S-M",
+        "available": true
+      },
+      {
+        "label": "L-XL",
+        "available": true
+      }
+    ],
+    "images": [
+      "assets/settled-set-olive-breeze-1.jpg",
+      "assets/settled-set-olive-breeze-2.jpg",
+      "assets/settled-set-olive-breeze-3.jpg"
+    ],
+    "source": "https://kellamw.com/products/settled-set-olive-breeze",
+    "description": "Ensemble léger. Ensemble deux pièces, composé d'une chemise et un pantalon wide leg. De l’idée au produit, entièrement signé Kella. Chemise : Coupe droite et ample Fermeture croisée à boutons Manches longues raglan Col chemisier Dos avec plis creux Pièce versatile : à porter fermée comme chemise, ou ouverte en veste légère. Pantalon : Pantalon large à tombé fluide Taille structurée avec élastique pour plus de confort Couture nervure devant Poches latérales pratiques Deux poches plaquées à l'arrière Composition : Popeline effet lin. 100% Coton organique. Entretien : Lavage en machine à max 20 ºC, cycle délicat Repassage à température douce (max. 110 ºC) Ne pas sécher en machine."
+  },
+  {
+    "id": "settled-set-butter-yellow",
+    "title": "Settled Set - Butter Yellow",
+    "price": 550,
+    "currency": "MAD",
+    "sizes": [
+      "S-M",
+      "L-XL"
+    ],
+    "available": true,
+    "variants": [
+      {
+        "label": "S-M",
+        "available": true
+      },
+      {
+        "label": "L-XL",
+        "available": true
+      }
+    ],
+    "images": [
+      "assets/settled-set-butter-yellow-1.jpg",
+      "assets/settled-set-butter-yellow-2.jpg",
+      "assets/settled-set-butter-yellow-3.jpg"
+    ],
+    "source": "https://kellamw.com/products/settled-set-butter-yellow",
+    "description": "Ensemble léger. Ensemble deux pièces, composé d'une chemise et un pantalon wide leg. De l’idée au produit, entièrement signé Kella. Chemise : Coupe droite et ample Fermeture croisée à boutons Manches longues raglan Col chemisier Dos avec plis creux Pièce versatile : à porter fermée comme chemise, ou ouverte en veste légère. Pantalon : Pantalon large à tombé fluide Taille structurée avec élastique pour plus de confort Couture nervure devant Poches latérales pratiques Deux poches plaquées à l'arrière Composition : Popeline effet lin. 100% Coton organique. Entretien : Lavage en machine à max 20 ºC, cycle délicat Repassage à température douce (max. 110 ºC) Ne pas sécher en machine."
+  }
+]
